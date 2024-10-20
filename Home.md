@@ -68,7 +68,7 @@ npm install
 yarn install
 ```
 **3.	Set up environment variables:** <br>
-Copy the .env.sample file and rename it to .env. Adjust the values according to your configuration.
+Copy the .env.sample file and rename it to .env.(development | production | test) Adjust the values according to your configuration.
 
 **4.	Run MongoDB:** <br>
 Ensure MongoDB is running. You can use a local MongoDB instance or MongoDB Atlas.
